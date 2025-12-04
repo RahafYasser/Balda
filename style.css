@@ -1,0 +1,193 @@
+body{
+background-color :#F3EFE7;       
+font-family: "Cairo", sans-serif;
+height: 100vh; 
+margin: 0;                                 
+}
+
+div.header { 
+background-color: #F3EFE7;
+overflow: hidden;
+padding: 10px;
+margin: 20px;
+border-bottom: 3px solid #00331A;
+ } 
+
+ p.block{
+  background-color:#F3EFE7;
+  font-family: "Cairo", sans-serif;
+  font-size: 18px;
+  padding: 10px 20px;
+  margin: 0;
+  cursor: pointer;  
+
+} 
+button.blockk{
+  background-color: #F3EFE7;
+  border: none;
+  font-size: 18px;
+  cursor: pointer; 
+  font-family: "Cairo", sans-serif;
+ 
+
+}
+  #blocks{
+  background-color: #F3EFE7;
+  display: flex;              
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 10px;                  
+  color:#00331A;
+  padding: 10px;
+  right: 3%;
+  top:3%;
+  margin-top:5px;
+  
+  }
+ img.dd { 
+float:right;
+border-radius: 50%;
+object-fit: cover; 
+padding: 2px; 
+background: white;
+display:inline-block ; 
+right: 3%;
+top:3%;
+margin-top:5px;
+         
+  }
+  
+
+div.ss{
+   position: relative;
+    width: 1500px;
+    height: 800px;
+}
+div.aa{
+  position: absolute;
+    top: 5%;     
+    left: 72%;
+    margin-right: 1%;
+    font-size: 18px;
+    font-family:Cairo;
+    color: #00331A;
+}
+div.ll{
+  font-size: 35px;
+  font-family:Cairo;
+  text-align: center;
+  margin-right:4% ;
+  color: #003308;
+  margin-top:1%;
+  text-shadow: 2px 2px 0px #FFFFFF, 5px 4px 0px rgba(0,0,0,0.15);
+}
+img.ww{
+  width: 15%;
+  height: 15%;
+}
+div.pic{
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  flex-direction: row;  
+  gap: 2em;
+  padding: 10px;
+  background-color: #F3EFE7;
+}
+div.ser{
+  display: flex; 
+  align-items: center;
+  padding: 1%;
+  gap: 0.5em; 
+}
+
+ 
+div.proj {
+   border: 1px;
+    border-color: black;
+    border-style: solid;
+    border: 4px groove gray;
+    height: 15%;
+    width: 22%;
+    background-color :#FFE6E6 ;
+    float: left;
+    margin-top: 3%;
+    margin-bottom: 3%;
+    margin-left: 1em;
+    padding: 3%;
+    text-align: center;
+    flex: 1;                
+}
+img.a{
+ width: 180px;  
+  height: auto;
+  border: 2px solid #003308;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+div.sugg{
+  margin-top: 2%;
+  font-size: 35px;
+  font-family:Cairo;
+  text-align: right;
+  margin-right:4% ;
+  color: #003308;
+  margin-top:1%;
+text-shadow: 2px 2px 0px #FFFFFF, 5px 4px 0px rgba(0,0,0,0.15);
+}
+textarea.sug{
+  float:right;
+}
+button.block{
+  background-color:white;
+  font-family: "Cairo", sans-serif;
+  font-size: 18px;
+  padding: 10px 20px;
+  margin: 0;
+  cursor: pointer;  
+  border: none;
+} 
+#model{
+  
+  margin-right: 2%;
+  direction: rtl;
+  display: block;
+  margin-top: 2px; /* 👈 حل المشكلة */
+
+
+}
+h2.su{
+  display: inline-block;
+ 
+}
+button.sub{
+  background-color: #00331A;
+  color: aliceblue;
+  font-family: "Cairo";
+  font-size: 100%;
+  cursor: pointer; 
+
+}
+input, textarea {
+  background-color: #f3f8f5; 
+  color: #003308;           
+  border: 2px solid #00331A; 
+  border-radius: 8px;        
+  padding: 6px;
+  margin-top: 4px;
+  width: 250px;
+}
+div.footer {
+  background-color: #2E4A2F;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-family: "Tajawal", sans-serif;
+  border-radius: 10px 10px 0 0;
+  font-size: 14px;
+  margin-top: 40px; 
+  clear: both;  /* مهم جداً */
+  width: 100%;
+  display: block;
+}
